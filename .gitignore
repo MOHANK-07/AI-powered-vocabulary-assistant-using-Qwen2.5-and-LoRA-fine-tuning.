@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Model checkpoints and weights
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Dataset files
+*.csv
+*.json
+*.parquet
