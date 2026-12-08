@@ -1,0 +1,15 @@
+# LexiMate - Python dependencies
+
+# Deep Learning
+torch==2.14.1
+
+# Hugging Face ecosystem
+transformers>=5.22.1,<5.25.0
+datasets
+peft
+accelerate
+
+# Data processing and utilities
+pandas
+tqdm==4.67.3
+matplotlib
